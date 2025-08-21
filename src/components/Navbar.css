@@ -1,0 +1,22 @@
+.navbar {
+  background-color: #171923; /* dark background */
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  color: #C31331; /* primary red */
+  font-size: 1.5rem;
+}
+
+.nav-links a {
+  color: #CBB2AB; /* muted neutral */
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #F79E1B; /* accent orange */
+}

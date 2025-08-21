@@ -1,0 +1,38 @@
+/* src/components/LoginSelection.css */
+.login-selection {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.login-selection h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.login-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.login-selection button {
+  background: #4a4a7d;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-selection button:hover {
+  background: #2c2c54;
+  transform: scale(1.05);
+}

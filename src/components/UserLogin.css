@@ -1,0 +1,111 @@
+/* src/components/UserLogin.css */
+.user-login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #00b09b, #96c93d);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.user-login .login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 40px 35px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  color: white;
+}
+
+.user-login h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.user-login form {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-login input {
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.user-login input::placeholder {
+  color: #999;
+}
+
+.user-login .forgot {
+  text-align: right;
+  margin: 5px 0 15px;
+  font-size: 0.9rem;
+  color: #eee;
+  cursor: pointer;
+}
+
+.user-login button {
+  background: #228b22;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.user-login button:hover {
+  background: #145c14;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ccc;
+  margin: 0 10px;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.social-login button {
+  border: none;
+  background: white;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-login button:hover {
+  transform: scale(1.1);
+}
+
+.register-text {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ddd;
+}

@@ -1,0 +1,111 @@
+/* src/components/AdminLogin.css */
+.admin-login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0052d4, #4364f7, #6fb1fc);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.admin-login .login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 40px 35px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  color: white;
+}
+
+.admin-login h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.admin-login form {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-login input {
+  margin: 10px 0;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.admin-login input::placeholder {
+  color: #999;
+}
+
+.admin-login .forgot {
+  text-align: right;
+  margin: 5px 0 15px;
+  font-size: 0.9rem;
+  color: #eee;
+  cursor: pointer;
+}
+
+.admin-login button {
+  background: #1e3c72;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.admin-login button:hover {
+  background: #2a5298;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ccc;
+  margin: 0 10px;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.social-login button {
+  border: none;
+  background: white;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-login button:hover {
+  transform: scale(1.1);
+}
+
+.register-text {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #ddd;
+}
